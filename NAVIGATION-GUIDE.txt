@@ -1,0 +1,48 @@
+# 🎯 JCBelle Bakery - Easy Navigation Guide
+
+## 📍 Navigation Flow - You Can Go Anywhere from Anywhere!
+
+### From Landing Page (landing.php):
+After Login, you'll see 3 buttons in the header:
+- 👥 **Client Dashboard** → See all products
+- ⚙️ **Admin Dashboard** → Manage products
+- 🚪 **Logout** → Sign out
+
+### From Client Dashboard (client-dashboard.php):
+Navigation buttons in header:
+- ⚙️ **Admin Dashboard** → Switch to admin mode
+- 🏠 **Home** → Back to landing page
+- 🚪 **Logout** → Sign out
+
+### From Admin Dashboard (admin.php):
+Navigation buttons in header:
+- 👥 **Client Dashboard** → Switch to client view
+- 🏠 **Home** → Back to landing page
+
+## 🔄 Quick Navigation Examples:
+
+**Want to go from Client Dashboard to Admin Dashboard?**
+✅ Just click "⚙️ Admin Dashboard" button at the top!
+
+**Want to go from Admin Dashboard to Client Dashboard?**
+✅ Just click "👥 Client Dashboard" button at the top!
+
+**Want to go back to home from anywhere?**
+✅ Just click "🏠 Home" button!
+
+## 🎨 Button Colors:
+
+- 👥 **Client Dashboard** = Green gradient
+- ⚙️ **Admin Dashboard** = Purple gradient
+- 🏠 **Home** = Pink outline
+- 🚪 **Logout** = Gray outline
+
+## ✨ No More Going Back!
+
+You can now:
+✅ Jump between Client and Admin dashboards directly
+✅ Always see both options when logged in
+✅ Navigate freely without using browser back button
+✅ One-click access to any section
+
+**All navigation buttons are always visible at the top of every page!**

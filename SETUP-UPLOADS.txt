@@ -1,0 +1,42 @@
+# IMPORTANT SETUP INSTRUCTIONS
+
+## 📁 Create Uploads Folder
+
+Before using the system, you MUST create an uploads folder:
+
+### Windows (XAMPP):
+1. Go to: `C:\xampp\htdocs\jcbelle\`
+2. Create a new folder named: `uploads`
+3. Inside `uploads`, create another folder named: `products`
+
+Final structure should be:
+```
+C:\xampp\htdocs\jcbelle\
+├── uploads/
+│   └── products/
+├── admin.php
+├── landing.php
+├── client-dashboard.php
+└── ... (other files)
+```
+
+### Setting Permissions (if needed):
+- Right-click `uploads` folder
+- Properties → Security
+- Make sure "Users" has "Write" permission
+
+## ✅ Verification
+
+After creating the folder, the system will:
+- ✅ Upload product images to `uploads/products/`
+- ✅ Display images properly in admin dashboard
+- ✅ Display images properly in client dashboard
+- ✅ Display images properly on landing page
+
+## 🚨 Common Issues
+
+**Problem**: "Failed to upload image"
+**Solution**: Make sure the `uploads/products/` folder exists and has write permissions
+
+**Problem**: Images don't show
+**Solution**: Check that images are being saved to `uploads/products/` folder
